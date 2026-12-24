@@ -1,9 +1,9 @@
-# Vallarian FAQ
+# Tristarian FAQ
 
 **Who is Eric?**
-Eric Newbury is the founder of Vallarian. A discovery call reaches him.
+Eric Newbury is the founder of Tristarian. A discovery call reaches him.
 
-**What does Vallarian build?**
+**What does Tristarian build?**
 AI agents that do real work inside a business: workflow automation, AI testing and evaluation,
 voice and conversational AI, and e-commerce engineering for Shopify. See about.md for the full list.
 

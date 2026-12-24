@@ -10,5 +10,5 @@
   calendar — not a personal or staff account.
 
 ## This file is a demo sample
-The Vallarian demo business-info directory (about / faq / hours / prices / policies) is the shared
-sample both Vallarian products read. A real client's directory carries that client's own facts.
+The Tristarian demo business-info directory (about / faq / hours / prices / policies) is the shared
+sample both Tristarian products read. A real client's directory carries that client's own facts.
