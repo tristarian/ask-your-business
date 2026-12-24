@@ -62,12 +62,12 @@ the conversation to a human. One `<script>` tag installs it.
 ## One business-info source per client (shared with the AI receptionist)
 
 The `docsDir` in a client config points at the client's business-info directory — about, FAQ,
-hours, prices, policies — and that SAME directory is the one source both Vallarian products read:
+hours, prices, policies — and that SAME directory is the one source both Tristarian products read:
 the chatbot ingests it here, and the AI receptionist (the ai-voice-receptionist package) uploads
 it to Vapi's knowledge base via its `businessInfoDir`. One directory, two products, no second copy
 to drift.
 
-- **The shared sample**: `kits/vallarian-demo/` — the Vallarian demo business, canonical here.
+- **The shared sample**: `kits/vallarian-demo/` — the Tristarian demo business, canonical here.
   Both products' demo installs point at it by path; it is never forked per product.
   (`config/clients/vallarian-demo.json` points at it; its brand colour is a demo placeholder.)
 - **The shared rule**: *"I'm not sure. Want me to pass this to the team?"* — the canonical
@@ -91,4 +91,4 @@ WhatsApp/Messenger channels and voice.
 
 ---
 
-© Vallarian. All rights reserved.
+© Tristarian. All rights reserved.

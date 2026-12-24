@@ -1,6 +1,6 @@
-# About Vallarian
+# About Tristarian
 
-Vallarian is the consulting arm of Vallaryn: AI agents that do real work inside a business, not
+Tristarian builds AI agents that do real work inside a business, not
 chatbots that only talk. We build and ship working systems for small teams.
 
 ## What we do
@@ -22,5 +22,5 @@ chatbots that only talk. We build and ship working systems for small teams.
 ## Who runs it
 Eric Newbury is the founder. He is the person a discovery call reaches.
 
-This file is part of the Vallarian demo business-info sample — the same directory both the website
+This file is part of the Tristarian demo business-info sample — the same directory both the website
 chatbot (`docsDir`) and the AI receptionist (`businessInfoDir`) read. One source per client.
